@@ -4,7 +4,7 @@ Amendment Floor is a committee voting record for motions that change after votin
 
 The signed-out page opens to a fictional community equipment fund case. The sample is labeled **LOCAL PREVIEW** until the configured Studionet contract is read successfully. Historical tallies, latest contract reads, and browser-saved transaction submissions stay separate.
 
-The current protected review deployment is [Amendment Floor](https://amendment-floor-preview-6l7cnmzd9-wattxs-projects.vercel.app). Vercel Authentication remains enabled; the deployment serves the stable Studionet configuration and does not use a shared domain alias.
+The GitHub-connected release is [Amendment Floor](https://amendment-floor.vercel.app).
 
 ## Requirements
 
@@ -131,6 +131,6 @@ One contract per motion keeps committees and cases independent. The current cont
 - [Design direction](docs/DESIGN_DIRECTION.md)
 - [Proof manifest](proof/manifest.json)
 - [Builder → Projects draft](docs/submission/BUILDER_PROJECTS_DRAFT.md)
-- [Continuation prompt](CONTINUE.md)
+- [Final Studionet verification](proof/final-verification.json)
 
 For each deployed contract, the reviewer handoff includes an opened direct GenLayer Explorer contract-address link as a separate **GenLayer Explorer Contract** evidence entry. Transaction evidence and source revision are separate entries. No Portal form is submitted and no repository visibility is changed.

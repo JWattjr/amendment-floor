@@ -1,6 +1,6 @@
 # Builder → Projects submission draft
 
-Submission readiness: pending a GitHub repository evidence link and a website reviewers can open. The current internal preview requires Vercel Authentication. See the [Portal Projects form](https://portal.genlayer.foundation/submit-contribution).
+Submission readiness depends on reviewer access to the website and source repository. See the [Portal Projects form](https://portal.genlayer.foundation/submit-contribution).
 
 ## Project fields
 
@@ -9,7 +9,7 @@ Submission readiness: pending a GitHub repository evidence link and a website re
 - **One-liner (180 character maximum):** Track which committee ballots carry across editorial amendments and which require fresh consent when a motion changes materially.
 - **Description (1,000 character maximum):** Amendment Floor helps committees preserve voter consent when a motion changes after voting begins. GenLayer validators compare the frozen versions and classify the change. The contract applies each voter's recorded preference, links carried ballots to their original version, and resets every ballot after a material amendment. The live Studionet case follows a library equipment motion from a spelling correction to a tenfold increase in the spending cap. A separate live control shows that changing permission into an obligation also clears prior ballots. The completed case gives stewards a way to inspect the rulings, each version's tally, and the provenance of the votes.
 - **Network:** GenLayer Studionet (chain 61999; canonical RPC `https://studio.genlayer.com/api`)
-- **Website (required):** Pending a stable reviewer-accessible URL. [Internal Vercel preview](https://amendment-floor-preview-6l7cnmzd9-wattxs-projects.vercel.app) redirects signed-out visitors to SSO.
+- **Website (required):** [Amendment Floor](https://amendment-floor.vercel.app).
 - **GitHub:** [Amendment Floor source](https://github.com/JWattjr/amendment-floor).
 - **Source revision:** `sha256:d92f6eca0cb8d29f303423dd75a066a9bb261de24ed6e47d4990b11df479f9b4` (SHA-256 of the pinned contract source and generated `dist/` files; refresh after any code or deployment-config change)
 - **Main contract:** [`0xA2991d9ce10601eE134D3C89b506F8dE8AdE551a`](https://explorer-studio.genlayer.com/address/0xA2991d9ce10601eE134D3C89b506F8dE8AdE551a) (CLOSED / `NO_QUORUM`; final tally 1 YES / 0 NO / 2 awaiting, quorum 2)
