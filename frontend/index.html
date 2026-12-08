@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f7f2" />
+    <meta name="description" content="A public case file showing how amendments change voter consent and committee tallies." />
+    <title>Amendment Floor — Community equipment fund</title>
+    <link rel="preload" href="./fonts/dm-sans-400.woff" as="font" type="font/woff" crossorigin />
+    <link rel="preload" href="./fonts/dm-sans-700.woff" as="font" type="font/woff" crossorigin />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./vendor/genlayer.js"></script>
+    <script defer src="./main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to the case record</a>
+    <header class="masthead">
+      <a class="wordmark" href="#top" aria-label="Amendment Floor home">
+        <span class="wordmark-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>AMENDMENT<br /><b>FLOOR</b></span>
+      </a>
+      <div class="masthead-record"><span class="crosshair" aria-hidden="true"></span><span>PUBLIC CASE FILE</span></div>
+      <div class="masthead-actions">
+        <span id="networkBadge" class="network-badge"><i class="status-dot"></i><span>LOCAL PREVIEW</span></span>
+        <button class="button button-ink button-connect" id="connectButton" type="button">Connect wallet</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="opening" id="top" aria-labelledby="opening-title">
+        <div class="opening-copy">
+          <h1 id="opening-title">A vote can survive a typo.<br /><em>It cannot inherit a new promise.</em></h1>
+          <p>Amendment Floor keeps a ballot attached to the version its voter approved. GenLayer validators judge what changed; the contract applies each voter’s recorded carry preference and recalculates the tally.</p>
+          <a class="text-link" href="#inspect-material">Inspect this amendment <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="opening-seal" aria-label="Fictional teaching case">
+          <span class="seal-ring">AF / 026</span>
+          <span class="seal-caption">FICTIONAL<br />TEACHING CASE</span>
+        </div>
+        <span class="registration registration-top" aria-hidden="true"></span>
+      </section>
+
+      <section class="case-heading" aria-labelledby="case-title">
+        <div>
+          <div class="case-meta"><span>CASE AF–026</span><span>COMMUNITY EQUIPMENT FUND</span><span id="readMode">LOCAL-ONLY RECORD</span></div>
+          <h2 id="case-title">A library fund, amended in public.</h2>
+          <p class="case-summary">Three fictional voters authorize a library equipment purchase. The first change fixes a spelling error. The next raises its cap from 10,000 to 100,000 credits.</p>
+        </div>
+        <div class="read-stamp" id="readStamp"><span class="stamp-mark" aria-hidden="true">L</span><span><b>Sample state</b><small>Not read from a contract</small></span></div>
+      </section>
+
+      <section class="featured-plate" id="inspect-material" aria-labelledby="material-title">
+        <div class="plate-topline">
+          <span class="plate-label"><span class="crosshair" aria-hidden="true"></span> AMENDMENT RECORD</span>
+          <span class="plate-version" id="materialVersion">VERSION 03 / OPEN</span>
+        </div>
+        <div class="plate-title-row">
+          <div><h2 id="material-title">A tenfold increase asks again.</h2><p class="plate-deck">The permission stays the same. The spending limit does not.</p></div>
+          <span class="decision-seal material-seal" id="materialDecision">MATERIAL <i>·</i> AMOUNT</span>
+        </div>
+
+        <div class="comparison-grid" id="materialComparison">
+          <article class="motion-text motion-before">
+            <div class="motion-heading"><span>PRIOR MOTION</span><span id="beforeVersion">V02</span></div>
+            <p id="beforeText">The committee may purchase library equipment using up to <mark>10,000 credits</mark>.</p>
+            <small>Frozen text · digest recorded in the contract</small>
+          </article>
+          <article class="motion-text motion-after">
+            <div class="motion-heading"><span>PROPOSED MOTION</span><span id="afterVersion">V03</span></div>
+            <p id="afterText">The committee may purchase library equipment using up to <mark>100,000 credits</mark>.</p>
+            <small>New cap · fresh authorization required</small>
+          </article>
+        </div>
+
+        <div class="evidence-line">
+          <span class="evidence-label">VALIDATOR EVIDENCE</span>
+          <span class="evidence-passages" id="materialPassages"><s>up to 10,000 credits</s><b aria-hidden="true">→</b><strong>up to 100,000 credits</strong></span>
+          <span class="evidence-criterion" id="materialCriterion">CRITERION / AMOUNT</span>
+          <p id="materialExplanation">The authorized cap increases tenfold. Every voter must decide on this version again.</p>
+        </div>
+
+        <div class="ballot-tally-grid">
+          <div class="ballot-register">
+            <div class="subsection-heading"><h3>Ballots affected</h3><span>FROZEN ROSTER · 03</span></div>
+            <div id="materialBallots" class="ballot-list">
+              <div class="ballot-row"><span class="ballot-person"><b>A</b><span>Ada Okafor<small>Voted YES on V03</small></span></span><span class="ballot-state state-yes">YES · FRESH</span></div>
+              <div class="ballot-row"><span class="ballot-person"><b>B</b><span>Tomi Bello<small>Exact-version-only on V02</small></span></span><span class="ballot-state state-awaiting">AWAITING</span></div>
+              <div class="ballot-row"><span class="ballot-person"><b>C</b><span>Kemi Danjuma<small>Material change clears carry</small></span></span><span class="ballot-state state-awaiting">AWAITING</span></div>
+            </div>
+          </div>
+          <div class="tally-register">
+            <div class="subsection-heading"><h3>Current tally</h3><span id="tallyVersion">V03 · LIVE</span></div>
+            <div class="tally-numbers" id="currentTally">
+              <div><strong>01</strong><span>YES</span></div><div><strong>00</strong><span>NO</span></div><div><strong>02</strong><span>AWAITING</span></div>
+            </div>
+            <p class="tally-rule">Awaiting is not a NO vote. Prior version tallies stay on the record.</p>
+          </div>
+        </div>
+
+        <div class="plate-footer">
+          <span id="materialSource">LOCAL PREVIEW · illustrative state</span>
+          <a class="text-link" href="#workflow">Open wallet actions <span aria-hidden="true">↘</span></a>
+        </div>
+        <span class="registration registration-corner" aria-hidden="true"></span>
+      </section>
+
+      <section class="history-section" id="case-history" aria-labelledby="history-title">
+        <div class="section-heading">
+          <div><h2 id="history-title">The vote, version by version.</h2><p>Each plate keeps its own tally and records where a carried ballot came from.</p></div>
+          <a class="text-link" id="spellingLink" href="#history-v2">Inspect the spelling correction <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="history-ledger" id="historyLedger">
+          <article class="history-entry">
+            <div class="history-index"><span>V01</span><span class="registration-mini" aria-hidden="true"></span></div>
+            <div class="history-motion"><h3>Original motion</h3><p>The committee may purchase library <mark>equipmnt</mark> using up to 10,000 credits.</p><small>Frozen at deployment · three eligible voters</small></div>
+            <div class="history-votes"><span class="history-tally">2 YES <i>·</i> 1 NO <i>·</i> 0 AWAITING</span><p>Ada YES / carry · Tomi YES / exact only · Kemi NO / carry</p></div>
+          </article>
+          <article class="history-entry" id="history-v2">
+            <div class="history-index"><span>V02</span><span class="registration-mini" aria-hidden="true"></span></div>
+            <div class="history-motion"><h3>Editorial · spelling fixed</h3><p><s>equipmnt</s> <b aria-hidden="true">→</b> <strong>equipment</strong></p><small>Actor, action, obligation, amount and conditions preserved</small></div>
+            <div class="history-votes"><span class="history-tally">2 YES <i>·</i> 1 NO <i>·</i> 0 AWAITING</span><p>Ada carried · Kemi carried · Tomi reaffirmed YES</p></div>
+            <a class="entry-inspect" href="#history-v2" aria-label="Inspect the spelling correction">↗</a>
+          </article>
+          <article class="history-entry history-current">
+            <div class="history-index"><span>V03</span><span class="registration-mini" aria-hidden="true"></span></div>
+            <div class="history-motion"><h3>Material · cap raised</h3><p><s>10,000</s> <b aria-hidden="true">→</b> <strong>100,000 credits</strong></p><small>Criterion / amount · fresh ballots required</small></div>
+            <div class="history-votes"><span class="history-tally">1 YES <i>·</i> 0 NO <i>·</i> 2 AWAITING</span><p>Ada cast fresh YES · Tomi and Kemi await</p></div>
+            <a class="entry-inspect" href="#inspect-material" aria-label="Inspect the material amendment">↗</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="semantic-section" aria-labelledby="semantic-title">
+        <div class="semantic-heading"><div><h2 id="semantic-title">When permission becomes an obligation.</h2><p>Two finalized amendments on a separate Studionet contract keep the cap at 100,000 credits.</p></div><span class="section-mark">STUDIONET</span></div>
+        <div class="semantic-controls" id="semanticControls">
+          <article><span class="control-result result-editorial">EDITORIAL · PARAPHRASE</span><p>“The committee <strong>is permitted to purchase</strong> library equipment with a ceiling of 100,000 credits.”</p><small>Previously: “The committee may purchase library equipment using up to 100,000 credits.” Ada's authorized YES carried.</small><p><a class="text-link" href="https://explorer-studio.genlayer.com/tx/0xd130b4218e9196aecf7d518fa4c43cb1cdd1874ca114ad89f827a298a6c11d9b">View editorial judgment ↗</a></p></article>
+          <article><span class="control-result result-material">MATERIAL · OBLIGATION</span><p>“The committee <strong>must purchase</strong> library equipment with a ceiling of 100,000 credits.”</p><small>Permission became a requirement. The prior ballot stopped counting.</small><p><a class="text-link" href="https://explorer-studio.genlayer.com/tx/0xca026bc749a14af99a745a158d949d7dc0f4ca503439cf7efb82b76e035160de">View material judgment ↗</a></p></article>
+        </div>
+        <p class="local-case-note" id="semanticSource"><a class="text-link" href="https://explorer-studio.genlayer.com/address/0x64Dd06cAFe5B2aaeE9Ae2A02210a0450f222C1e0">Open the semantic control contract on Studionet ↗</a></p>
+      </section>
+
+      <section class="workflow-section" id="workflow" aria-labelledby="workflow-title">
+        <div class="workflow-intro">
+          <h2 id="workflow-title">Take the next action.</h2>
+          <p>Wallet actions call the deployed contract directly. The contract checks identity, frozen roster, deadlines, proposal state and the final validator ruling.</p>
+          <div id="walletStatus" class="wallet-status" role="status" aria-live="polite">Read-only preview. Connect a wallet after a contract address is configured.</div>
+        </div>
+        <div class="workflow-controls">
+          <div class="vote-controls action-block">
+            <div class="action-heading"><h3>Vote on the current version</h3><span>VOTER ACTION</span></div>
+            <label class="carry-option"><input type="checkbox" id="carryPreference" /> <span>Allow my YES or NO ballot to carry across an EDITORIAL change.</span></label>
+            <div class="button-row"><button class="button button-ink" id="voteYes" type="button" disabled>Vote YES</button><button class="button button-outline" id="voteNo" type="button" disabled>Vote NO</button></div>
+            <small>Leave unchecked for exact-version-only. Reaffirmation replaces a carried ballot once.</small>
+          </div>
+          <div class="steward-controls action-block">
+            <div class="action-heading"><h3>Propose an amendment</h3><span>AUTHORIZED PROPOSER</span></div>
+            <label class="field-label" for="proposalText">New motion text</label>
+            <textarea id="proposalText" rows="3" maxlength="4000" placeholder="Enter the complete replacement motion."></textarea>
+            <button class="button button-ink" id="proposeButton" type="button" disabled>Propose this version</button>
+          </div>
+          <div class="review-controls action-block">
+            <div class="action-heading"><h3>Advance the amendment</h3><span>PUBLIC REVIEW</span></div>
+            <p id="pendingProposalSummary">No unresolved proposal. The current motion stays authoritative until adoption.</p>
+            <div class="button-row wrap-row"><button class="button button-outline" id="judgeButton" type="button" disabled>Request GenLayer review</button><button class="button button-outline" id="adoptButton" type="button" disabled>Adopt finalized ruling</button><button class="button button-outline" id="rejectButton" type="button" disabled>Reject proposal</button><button class="button button-outline" id="expireButton" type="button" disabled>Expire after cutoff</button><button class="button button-outline" id="closeButton" type="button" disabled>Close voting</button></div>
+            <small>Adoption is atomic. Only an EDITORIAL ruling can carry opted-in ballots; MATERIAL, INSUFFICIENT and unfinalized cases carry none.</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="records-section" id="records" aria-labelledby="records-title">
+        <div class="section-heading records-heading"><div><h2 id="records-title">Reads and receipts, kept distinct.</h2><p>A contract read shows current state. A wallet receipt shows a submitted transaction and its lifecycle.</p></div><button class="button button-outline" id="refreshButton" type="button">Refresh contract read</button></div>
+        <div class="record-columns">
+          <article class="record-column"><div class="record-column-heading"><h3>Latest contract read</h3><span id="contractReadTime">No live read</span></div><p id="contractReadSummary">The visible case is sample state. It is not an on-chain receipt or contract read.</p><a id="explorerContractLink" class="text-link hidden" href="#" target="_blank" rel="noreferrer">Open GenLayer Explorer contract <span aria-hidden="true">↗</span></a></article>
+          <article class="record-column"><div class="record-column-heading"><h3>Wallet submissions</h3><span id="receiptCount">0 RECORDED</span></div><ul class="receipt-list" id="receiptList"><li class="empty-receipt">No wallet submissions in this browser.</li></ul></article>
+        </div>
+      </section>
+
+      <details class="network-details">
+        <summary>Network and contract configuration</summary>
+        <div class="network-detail-body"><p>Default target: stable GenLayer Studionet. The app checks chain ID 61999 and the canonical Studio fee configuration before enabling a wallet action.</p><p id="configurationSummary">No deployed address configured. This page is serving the fictional local preview.</p><code id="configuredAddress">Contract address: not configured</code></div>
+      </details>
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <a class="wordmark" href="#top"><span class="wordmark-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>AMENDMENT<br /><b>FLOOR</b></span></a>
+      <p>Fictional committee record · no real spending occurs here.</p>
+      <a class="back-top" href="#top">Back to the case ↑</a>
+    </footer>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>

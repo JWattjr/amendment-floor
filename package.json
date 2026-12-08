@@ -1,0 +1,22 @@
+{
+  "name": "amendment-floor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bundle:sdk": "node scripts/bundle-sdk.mjs",
+    "build": "node scripts/build.mjs",
+    "dev": "python -m http.server 4173 --directory dist",
+    "test:direct": "python -m pytest tests/direct/ -v",
+    "lint:contract": "genvm-lint check contracts/amendment_floor.py --json",
+    "source:hash": "node scripts/source-digest.mjs",
+    "verify:state": "node scripts/verify-state.mjs",
+    "live:studionet": "node scripts/studionet-demo.mjs"
+  },
+  "dependencies": {
+    "genlayer-js": "2.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

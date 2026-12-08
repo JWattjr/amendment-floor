@@ -1,0 +1,14 @@
+{
+  "mode": "deployed",
+  "networkName": "GenLayer Studionet",
+  "genlayerChain": "studionet",
+  "genlayerRpc": "https://studio.genlayer.com/api",
+  "chainId": 61999,
+  "chainRpc": "https://studio.genlayer.com/api",
+  "expectedGenesisHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "identityCheck": "chain-id-and-studio-fee-config",
+  "contractAddress": "0xA2991d9ce10601eE134D3C89b506F8dE8AdE551a",
+  "contractExplorerBase": "https://explorer-studio.genlayer.com/address/",
+  "transactionExplorerBase": "https://explorer-studio.genlayer.com/tx/",
+  "chainTransactionExplorerBase": "https://explorer-studio.genlayer.com/tx/"
+}

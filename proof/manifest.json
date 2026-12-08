@@ -1,0 +1,137 @@
+{
+  "application": "Amendment Floor",
+  "recordType": "Fictional community equipment fund",
+  "deploymentStatus": "STUDIONET_FINALIZED_NO_QUORUM",
+  "protectedPreview": {
+    "url": "https://amendment-floor-preview-6l7cnmzd9-wattxs-projects.vercel.app",
+    "status": "READY",
+    "access": "Vercel Authentication",
+    "content": "Fictional committee case connected to the main Studionet contract",
+    "deploymentId": "dpl_7kjZFTcRfPgzY3yTyXxvaYkcSUca",
+    "projectId": "prj_JtySMG2nKpD5C93bYAmPKu8Yr2Rr",
+    "target": "production deployment without domain aliases"
+  },
+  "network": {
+    "name": "GenLayer Studionet",
+    "chainId": 61999,
+    "genesisHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "identityCheck": "chain ID 61999 + canonical Studio RPC + sim_getFeeConfig.enabled=true",
+    "genlayerRpc": "https://studio.genlayer.com/api",
+    "chainRpc": "https://studio.genlayer.com/api",
+    "explorerBase": "https://explorer-studio.genlayer.com"
+  },
+  "contract": {
+    "name": "AmendmentFloor",
+    "source": "contracts/amendment_floor.py",
+    "runner": "py-genlayer:kzybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0",
+    "address": "0xA2991d9ce10601eE134D3C89b506F8dE8AdE551a",
+    "explorerContractUrl": "https://explorer-studio.genlayer.com/address/0xA2991d9ce10601eE134D3C89b506F8dE8AdE551a",
+    "deploymentTransaction": "0x98e89d5e0f3fd3b2e803514e6992be463962025cc57cc0d566f0d2d38f455e90"
+  },
+  "semanticControlContract": {
+    "name": "AmendmentFloor semantic controls",
+    "source": "contracts/amendment_floor.py",
+    "address": "0x64Dd06cAFe5B2aaeE9Ae2A02210a0450f222C1e0",
+    "explorerContractUrl": "https://explorer-studio.genlayer.com/address/0x64Dd06cAFe5B2aaeE9Ae2A02210a0450f222C1e0",
+    "deploymentTransaction": "0x0aafdae51f2013c14d805a44a60fab8c1ba28b077195fcecdf5189547966a776",
+    "status": "OPEN_TEST_CONTROL"
+  },
+  "finalOutcome": {
+    "contract": "0xA2991d9ce10601eE134D3C89b506F8dE8AdE551a",
+    "status": "CLOSED",
+    "result": "NO_QUORUM",
+    "finalTally": { "yes": 1, "no": 0, "awaiting": 2 },
+    "quorumRequired": 2,
+    "closeTransaction": "0x16aa104a52d56e74e8a74b9f520b34441d5636396e871219ad24da264e4713b9",
+    "closeExplorerUrl": "https://explorer-studio.genlayer.com/tx/0x16aa104a52d56e74e8a74b9f520b34441d5636396e871219ad24da264e4713b9",
+    "finalizedAt": "2026-12-08T17:05:53.823Z"
+  },
+  "sourceRevision": "sha256:d92f6eca0cb8d29f303423dd75a066a9bb261de24ed6e47d4990b11df479f9b4",
+  "checks": {
+    "genvmLint": { "status": "PASS", "result": "v0.6 runner syntax and 8-method ABI validated locally" },
+    "directTests": { "status": "PASS", "result": "12 cases passed with genlayer-test 0.30.0rc2 against the unmodified contract and pinned v0.6 runner. Model outcomes were mocked. Tests include rejection of a stale ballot after adoption." },
+    "frontendBuild": { "status": "PASS", "result": "Studionet static build and source digest recorded; the protected deployment serves chain 61999 and the main contract address." },
+    "dependencyInstall": { "status": "PASS", "result": "npm ci succeeded, the official Phase 3 SDK 2.2.0 was pinned, and the browser bundle was rebuilt." },
+    "studionetPreflight": { "status": "PASS", "result": "Read-only check verified canonical Studionet chain ID 61999, the enabled v0.6 fee configuration, and the Studio Explorer. The Studio block-zero hash is all zeroes and is not used as a unique network identity." },
+    "studionetFaucet": { "status": "PASS", "result": "Four newly generated project-dedicated signers each received and verified 1 faucet GEN; the four pre-existing CLI accounts were not modified." },
+    "studionetDeployment": { "status": "PASS", "result": "Both contracts finalized successfully on stable Studionet. Their direct Explorer contract pages show the exact addresses and matching deployment transactions." },
+    "liveGovernanceWorkflow": { "status": "PASS", "result": "Finalized close transaction 0x16aa104a52d56e74e8a74b9f520b34441d5636396e871219ad24da264e4713b9 closed the main motion as NO_QUORUM at 1 YES / 0 NO / 2 awaiting (quorum 2). Latest-final verification confirms V01 2 / 1, V02 2 / 1, V03 1 / 0 / 2 and recomputes every historical digest and tally." },
+    "semanticControls": { "status": "PASS", "result": "On the separate test-control contract, validators finalized the faithful permission paraphrase as EDITORIAL / surface_wording and may-to-must as MATERIAL / obligation. A read-only latest-final verifier confirmed 1 / 0 / 2 on V02, 0 / 0 / 3 on V03, and all historical digests and tallies. The control motion remains open; only the featured main motion was closed." },
+    "preCloseReadOnlyVerifier": { "status": "PASS", "result": "proof/pre-close-verification.json records successful latest-final reads from both contracts before the main voting deadline." },
+    "finalClose": { "status": "PASS", "result": "The main motion finalized as CLOSED / NO_QUORUM; Explorer shows the exact finalized transaction, accepted consensus, and SUCCESS execution." },
+    "postCloseReadOnlyVerifier": { "status": "PASS", "result": "proof/final-verification.json records the closed main state, the still-open semantic test control, and successful historical digest/tally recomputation for both." },
+    "authenticatedHosting": { "status": "PASS", "result": "The intended amendment-floor-preview deployment is READY. Signed-out HTTP redirects to Vercel SSO (302); authenticated CLI fetch returned the case page and deployment.json with chain 61999 and the main Studionet contract address. No shared alias was assigned." },
+    "editorialSpelling": { "status": "PASS", "result": "Spelling correction finalized as editorial; latest-final V02 read carried Ada YES and Kemi NO while Tomi's exact-version ballot awaited reaffirmation." },
+    "materialAmount": { "status": "PASS", "result": "The cap change from 10,000 to 100,000 credits finalized as material and reset all V03 ballots; Ada then cast a fresh YES." },
+    "materialObligation": { "status": "PASS", "result": "Changing may to must finalized as MATERIAL / obligation and cleared all previous ballots on semantic-control V03." },
+    "editorialParaphrase": { "status": "PASS", "result": "The faithful permission paraphrase finalized as EDITORIAL / surface_wording and carried only Ada's ballot, per her recorded preference." },
+    "browserDesktop": { "status": "PASS_LOCAL", "result": "Signed-out case, permanent material inspection anchor, final tally, and disabled vote controls observed in a browser." },
+    "browserMobile390px": { "status": "PASS_LOCAL", "result": "390px viewport rendered without page overflow. Spelling link reached the V02 history entry and the V03 tally remained 1 YES / 0 NO / 2 awaiting." }
+  },
+  "evidenceEntries": [
+    {
+      "type": "GenLayer Explorer Contract",
+      "label": "Amendment Floor main motion",
+      "network": "GenLayer Studionet",
+      "address": "0xA2991d9ce10601eE134D3C89b506F8dE8AdE551a",
+      "url": "https://explorer-studio.genlayer.com/address/0xA2991d9ce10601eE134D3C89b506F8dE8AdE551a",
+      "verified": true
+    },
+    {
+      "type": "GenLayer Explorer Contract",
+      "label": "Amendment Floor semantic controls",
+      "network": "GenLayer Studionet",
+      "address": "0x64Dd06cAFe5B2aaeE9Ae2A02210a0450f222C1e0",
+      "url": "https://explorer-studio.genlayer.com/address/0x64Dd06cAFe5B2aaeE9Ae2A02210a0450f222C1e0",
+      "verified": true
+    },
+    {
+      "type": "Read-only verification output",
+      "label": "Pre-close latest-final reads for both Studionet contracts",
+      "path": "proof/pre-close-verification.json",
+      "verified": true
+    },
+    {
+      "type": "GenLayer Explorer Transaction",
+      "label": "Main motion final close — NO_QUORUM",
+      "network": "GenLayer Studionet",
+      "hash": "0x16aa104a52d56e74e8a74b9f520b34441d5636396e871219ad24da264e4713b9",
+      "url": "https://explorer-studio.genlayer.com/tx/0x16aa104a52d56e74e8a74b9f520b34441d5636396e871219ad24da264e4713b9",
+      "verified": true
+    },
+    {
+      "type": "Read-only verification output",
+      "label": "Post-close latest-final reads for both Studionet contracts",
+      "path": "proof/final-verification.json",
+      "verified": true
+    }
+  ],
+  "decisiveTransactions": [
+    { "label": "Main contract deployment", "hash": "0x98e89d5e0f3fd3b2e803514e6992be463962025cc57cc0d566f0d2d38f455e90", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Ada YES on V01, carry enabled", "hash": "0x16ff6b760432457bb556453905f434ca3ee252e439b4f02737aaef403a72daee", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Tomi YES on V01, exact version", "hash": "0x9a6a36096310f227cc263928eb8a6869144f8c9f743fa4b60f8bd4927420b878", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Kemi NO on V01, carry enabled", "hash": "0x5a743b6370d7f649491abd0d969e5d596076b2c848d3ef8cf1b79c5e8c39c2ae", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Propose spelling correction", "hash": "0x82745ce5919e3d51fcd5babb93e978e64ce5f9a8e0836dc09a884955d5ed2d41", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Judge spelling correction", "hash": "0x3007bc26cc4aabdbd6055d71483a1f53ded401cf246a1204d083b42e050ffc1b", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Adopt spelling correction", "hash": "0x2a188b18319768a36536ca632ee29d65b39218394cb364d2cf562556bcf092ea", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Tomi reaffirms YES on V02", "hash": "0x6217320e1f3f49e0cd68440ef55512e86b432aad6c8b0fa7ff8cb9e932298f2a", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Propose material amount change", "hash": "0x393785f4428234db5b0a71147d444584d882f606b68e7ea9b27a69b917fccd1b", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Judge material amount change", "hash": "0x574e2b18a87ae18b8f3c6245d1f38bd13104eecafdad7e4ca928a8594c23e71c", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Adopt material amount change", "hash": "0xf23de3aa6e826b54f5e51c55246ff269e37d4e25c827c1f0dce3b5bb4e43132b", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Ada fresh YES on V03", "hash": "0xa1bbfe764db1ba08491eae5542162890d17008a7481fbfd23c3ff9f5cc19e5cf", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Semantic-control contract deployment", "hash": "0x0aafdae51f2013c14d805a44a60fab8c1ba28b077195fcecdf5189547966a776", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Semantic-control initial YES", "hash": "0xb18f4f86f2a60c3b7fb95e8b5d1dde21ea7cc30b9c4c5a06231c9ce15ed7a610", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Propose faithful permission paraphrase", "hash": "0xe68dc21405dac5f1d4f1cd53bc82be911b09015aa320149134b9d363c67fd215", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Judge faithful permission paraphrase", "hash": "0xd130b4218e9196aecf7d518fa4c43cb1cdd1874ca114ad89f827a298a6c11d9b", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Adopt faithful permission paraphrase", "hash": "0x5424a20e46f989c1d2bddbd1b242762067427f38c0774f1f92b06355ce0446b0", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Propose permission-to-obligation change", "hash": "0xe9ad5f1af95ea7095dcfe4fd1accd71b8c6763cf828a8ed5720a5e84faff99f0", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Judge permission-to-obligation change", "hash": "0xca026bc749a14af99a745a158d949d7dc0f4ca503439cf7efb82b76e035160de", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Adopt permission-to-obligation change", "hash": "0x2797aaaffa712e632a15e74c216955dacb876ef40d1675d624ef6eacb9c01ee6", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" },
+    { "label": "Main motion final close — NO_QUORUM", "hash": "0x16aa104a52d56e74e8a74b9f520b34441d5636396e871219ad24da264e4713b9", "status": "FINALIZED", "executionResult": "FINISHED_WITH_RETURN" }
+  ],
+  "limitations": [
+    "The separate semantic-control contract remains OPEN as a test-only record; the featured main motion is CLOSED with NO_QUORUM.",
+    "Direct-test language-model responses were mocked; only finalized Studio judgments will prove the live validator workflow.",
+    "No human identity, equipment purchase, or fund transfer is represented by the contract."
+  ]
+}

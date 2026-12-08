@@ -1,0 +1,89 @@
+{
+  "capturedAt": "2026-12-08 17:08:16 UTC",
+  "network": "GenLayer Studionet",
+  "chainId": 61999,
+  "genlayerRpc": "https://studio.genlayer.com/api",
+  "finalCloseTransaction": {
+    "hash": "0x16aa104a52d56e74e8a74b9f520b34441d5636396e871219ad24da264e4713b9",
+    "status": "FINALIZED",
+    "executionResult": "FINISHED_WITH_RETURN",
+    "consensusResult": "Accepted",
+    "explorerExecutionResult": "SUCCESS",
+    "explorerUrl": "https://explorer-studio.genlayer.com/tx/0x16aa104a52d56e74e8a74b9f520b34441d5636396e871219ad24da264e4713b9",
+    "explorerVerified": true,
+    "contract": "0xA2991d9ce10601eE134D3C89b506F8dE8AdE551a",
+    "finalizedAt": "2026-12-08T17:05:53.823Z"
+  },
+  "mainMotion": {
+    "contract": "0xA2991d9ce10601eE134D3C89b506F8dE8AdE551a",
+    "currentVersion": 3,
+    "status": "CLOSED",
+    "result": "NO_QUORUM",
+    "eligibleVoters": 3,
+    "quorumRequired": 2,
+    "decisions": [
+      {
+        "version": 2,
+        "decision": "EDITORIAL",
+        "criterion": "surface_wording",
+        "tally": {
+          "awaiting": 0,
+          "no": 1,
+          "yes": 2
+        }
+      },
+      {
+        "version": 3,
+        "decision": "MATERIAL",
+        "criterion": "amount",
+        "tally": {
+          "awaiting": 2,
+          "no": 0,
+          "yes": 1
+        }
+      }
+    ],
+    "finalTally": {
+      "awaiting": 2,
+      "no": 0,
+      "yes": 1
+    },
+    "allHistoricalDigestsAndTalliesVerified": true
+  },
+  "semanticControl": {
+    "contract": "0x64Dd06cAFe5B2aaeE9Ae2A02210a0450f222C1e0",
+    "currentVersion": 3,
+    "status": "OPEN",
+    "result": null,
+    "eligibleVoters": 3,
+    "quorumRequired": 2,
+    "decisions": [
+      {
+        "version": 2,
+        "decision": "EDITORIAL",
+        "criterion": "surface_wording",
+        "tally": {
+          "awaiting": 2,
+          "no": 0,
+          "yes": 1
+        }
+      },
+      {
+        "version": 3,
+        "decision": "MATERIAL",
+        "criterion": "obligation",
+        "tally": {
+          "awaiting": 3,
+          "no": 0,
+          "yes": 0
+        }
+      }
+    ],
+    "currentTally": {
+      "awaiting": 3,
+      "no": 0,
+      "yes": 0
+    },
+    "allHistoricalDigestsAndTalliesVerified": true
+  }
+}

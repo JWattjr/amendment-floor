@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.impeccable/
+CONTINUE.md
+.pytest_cache/
+__pycache__/
+*.py[cod]
+artifacts/
+.test-deps/
+.run-logs/
+.vercel/
+.env
+.env.*
+!.env.example
+contracts/.amendment_floor_direct_*.py
